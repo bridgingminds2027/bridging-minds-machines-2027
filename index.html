@@ -519,8 +519,11 @@ p.lead,
     @media(max-width:900px){.programme-table{min-width:880px}}
 
     /* ===== IMPORTANT DATES · timeline ===== */
-    .key-dates{grid-column:1/-1;margin-top:8px}
-    .kd{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;counter-reset:none}
+    .key-dates{grid-column:1/-1;margin-top:40px}
+    .app-grid .kd-eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-deep);margin:0 0 10px!important;display:flex;align-items:center;gap:13px}
+    .kd-eyebrow::before{content:"";width:34px;height:1px;background:currentColor;opacity:.55}
+    .app-grid .key-dates h3{font-family:var(--display);font-weight:500;font-size:clamp(32px,4.2vw,48px);line-height:1.06;letter-spacing:-.015em;color:var(--navy);margin:0 0 16px}
+    .kd{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;counter-reset:none}
     .kd::before{content:"";position:absolute;left:24px;right:24px;top:27px;height:2px;background:linear-gradient(90deg,var(--teal),var(--indigo));opacity:.35}
     .kd li{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:46px 20px 30px;display:flex;flex-direction:column;gap:2px;transition:transform .2s ease,box-shadow .2s ease}
     .kd li:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(10,27,56,.45)}
@@ -1415,6 +1418,7 @@ p.lead,
 </div>
 <p class="fee-note">The applicable fee will be confirmed during registration.</p>
 </div><div class="reveal key-dates">
+<p class="kd-eyebrow">Mark your calendar</p>
 <h3>Important dates</h3>
 <ol class="kd">
 <li><span class="kd-step">01</span><span class="kd-day">7 January</span><span class="kd-my">2027</span><span class="kd-ev">Applications open</span></li>
@@ -1446,7 +1450,7 @@ p.lead,
 <!-- ===== ACCOMMODATION ===== -->
 <section class="section accommodation" id="accommodation">
 <div class="wrap">
-<p class="eyebrow reveal">§ 09 — Accommodation</p>
+<p class="eyebrow reveal">§ 10 — Accommodation</p>
 <h2 class="head reveal">Recommended hotels</h2>
 <p class="lead reveal">
       Conference participants can benefit from special rates at the following hotels.
