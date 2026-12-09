@@ -543,6 +543,34 @@ p.lead,
     .kd li.is-school .kd-tag{border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.85)}
     @media(max-width:980px){.kd{grid-template-columns:repeat(2,minmax(0,1fr))}.kd::before{display:none}.kd li.is-school{grid-column:1/-1}}
     @media(max-width:520px){.kd{grid-template-columns:1fr}}
+
+    /* ===== ACCOMMODATION · hotel cards ===== */
+    .hotel-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+    @media(max-width:900px){.hotel-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){.hotel-grid{grid-template-columns:1fr}}
+    .hotel{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+    .hotel:hover{transform:translateY(-4px);box-shadow:0 22px 40px -24px rgba(10,27,56,.5)}
+    .h-img{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+    .h-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+    .hotel:hover .h-img img{transform:scale(1.05)}
+    .h-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(10,27,56,.45),rgba(10,27,56,0) 45%)}
+    .h-badge{position:absolute;left:16px;top:16px;z-index:1;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(10,27,56,.72);backdrop-filter:blur(4px);padding:6px 10px;border-radius:999px}
+    .h-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+    .h-where{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-deep);margin:0 0 6px}
+    .hotel h3{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.2;color:var(--navy);margin:0 0 18px}
+    .h-code{border:1.5px dashed rgba(15,168,158,.55);background:rgba(15,168,158,.06);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;margin-bottom:20px}
+    .h-code-k{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate)}
+    .h-code-v{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .h-code-t{font-family:var(--mono);font-size:16px;font-weight:500;color:var(--navy);letter-spacing:.04em}
+    .h-copy{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-deep);border:1px solid rgba(15,168,158,.5);border-radius:999px;padding:4px 10px;transition:background .2s,color .2s}
+    .h-code-v:hover .h-copy,.h-code-v.copied .h-copy{background:var(--teal);color:#fff;border-color:var(--teal)}
+    .h-code-v:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:4px}
+    .h-code-link{border-style:solid;border-color:var(--line);background:var(--mist)}
+    .h-code-note{font-size:13.5px;color:var(--ink);line-height:1.45}
+    .h-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:500;font-size:14.5px;padding:12px 18px;border-radius:8px;transition:background .2s}
+    .h-cta span{transition:transform .2s}
+    .h-cta:hover{background:var(--teal-deep)}
+    .h-cta:hover span{transform:translateX(4px)}
 </style>
 </head>
 <body>
@@ -1424,24 +1452,34 @@ p.lead,
       Conference participants can benefit from special rates at the following hotels.
       Please use the promotional code when making your reservation.
     </p>
-<div class="soc-grid">
-<div class="soc reveal">
+<div class="hotel-grid">
+<article class="hotel reveal">
+<div class="h-img"><img alt="Hotel Huerto del Cura" loading="lazy" src="huerto del cura 1.webp"/><span class="h-badge">Partner hotel</span></div>
+<div class="h-body">
+<p class="h-where">Elche · Palm grove</p>
 <h3>Hotel Huerto del Cura</h3>
-<img alt="Hotel Huerto del Cura" src="huerto del cura 1.webp" width="300"/>
-<p><strong>Discount code:</strong> TAILOR&amp;DONUT27</p>
-<p><a href="https://www.hotelhuertodelcura.com/" target="_blank">Book your stay →</a></p>
+<div class="h-code"><span class="h-code-k">Discount code</span><button class="h-code-v" type="button" data-code="TAILOR&amp;DONUT27" aria-label="Copy discount code TAILOR&amp;DONUT27"><span class="h-code-t">TAILOR&amp;DONUT27</span><span class="h-copy">Copy</span></button></div>
+<a class="h-cta" href="https://www.hotelhuertodelcura.com/" rel="noopener" target="_blank">Book your stay <span aria-hidden="true">→</span></a>
 </div>
-<div class="soc reveal">
+</article>
+<article class="hotel reveal">
+<div class="h-img"><img alt="Hotel Jardín Milenio" loading="lazy" src="jardin milenio 1.webp"/><span class="h-badge">Partner hotel</span></div>
+<div class="h-body">
+<p class="h-where">Elche · Palm grove</p>
 <h3>Hotel Jardín Milenio</h3>
-<img alt="Hotel Huerto del Cura" src="jardin milenio 1.webp" width="300"/>
-<p><strong>Discount code:</strong> TAILOR&amp;DONUT27</p>
-<p><a href="https://www.hoteljardinmilenio.com/" target="_blank">Book your stay →</a></p>
+<div class="h-code"><span class="h-code-k">Discount code</span><button class="h-code-v" type="button" data-code="TAILOR&amp;DONUT27" aria-label="Copy discount code TAILOR&amp;DONUT27"><span class="h-code-t">TAILOR&amp;DONUT27</span><span class="h-copy">Copy</span></button></div>
+<a class="h-cta" href="https://www.hoteljardinmilenio.com/" rel="noopener" target="_blank">Book your stay <span aria-hidden="true">→</span></a>
 </div>
-<div class="soc reveal">
+</article>
+<article class="hotel reveal">
+<div class="h-img"><img alt="Hotel Elche Centro – Meliá" loading="lazy" src="Melia.jpg"/><span class="h-badge">Partner hotel</span></div>
+<div class="h-body">
+<p class="h-where">Elche · City centre</p>
 <h3>Hotel Elche Centro – Meliá</h3>
-<img alt="Hotel Elche Centro – Meliá" src="Melia.jpg" width="300"/>
-<p><a href="https://urldefense.com/v3/__https://events.melia.com/es/events/hotel-elche-centro-by-melia/BRIDGINGS-MINDS---MACHINES__;!!D9dNQwwGXtA!Qv5HrWd3BOrgJ-mW-G065Vvy2K8xfmBup2imPAIqSXYqmWOH2ikbGEZbFc8rdrMcgQcHuGP36TokLJ_aJX__$" target="_blank">Book your stay →</a></p>
+<div class="h-code h-code-link"><span class="h-code-k">Special rate</span><span class="h-code-note">Book through the dedicated event link below to get the conference rate</span></div>
+<a class="h-cta" href="https://events.melia.com/es/events/hotel-elche-centro-by-melia/BRIDGINGS-MINDS---MACHINES" rel="noopener" target="_blank">Book your stay <span aria-hidden="true">→</span></a>
 </div>
+</article>
 </div>
 </div>
 </section>
@@ -1537,6 +1575,9 @@ p.lead,
       requestAnimationFrame(step);
     } else { if(pulse) pulse.style.display='none'; }
   })();
+</script>
+<script>
+document.querySelectorAll('.h-code-v').forEach(function(b){b.addEventListener('click',function(){var c=b.getAttribute('data-code'),t=b.querySelector('.h-copy');var done=function(){b.classList.add('copied');t.textContent='Copied';setTimeout(function(){b.classList.remove('copied');t.textContent='Copy';},1600);};if(navigator.clipboard){navigator.clipboard.writeText(c).then(done,done);}else{done();}});});
 </script>
 </body>
 </html>
