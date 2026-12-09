@@ -517,6 +517,32 @@ p.lead,
     /* empty */
     .programme-table td.empty-slot{text-align:center;vertical-align:middle;color:transparent;outline:0}
     @media(max-width:900px){.programme-table{min-width:880px}}
+
+    /* ===== IMPORTANT DATES · timeline ===== */
+    .key-dates{grid-column:1/-1;margin-top:8px}
+    .kd{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative;counter-reset:none}
+    .kd::before{content:"";position:absolute;left:24px;right:24px;top:27px;height:2px;background:linear-gradient(90deg,var(--teal),var(--indigo));opacity:.35}
+    .kd li{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:46px 20px 30px;display:flex;flex-direction:column;gap:2px;transition:transform .2s ease,box-shadow .2s ease}
+    .kd li:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(10,27,56,.45)}
+    .kd li::before{content:"";position:absolute;top:21px;left:20px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--teal)}
+    .kd .kd-step{position:absolute;top:19px;right:18px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--slate-2)}
+    .kd .kd-day{font-family:var(--display);font-size:46px;font-weight:500;line-height:1;color:var(--navy);letter-spacing:-.02em}
+    .kd .kd-my{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);margin:6px 0 14px}
+    .kd .kd-ev{font-size:15px;font-weight:600;color:var(--navy);line-height:1.35}
+    .kd .kd-tag{align-self:flex-start;margin-top:auto;position:relative;top:10px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+    .kd li.is-deadline{border-color:var(--teal);box-shadow:0 0 0 3px rgba(15,168,158,.12)}
+    .kd li.is-deadline::before{background:var(--teal)}
+    .kd li.is-deadline .kd-tag{background:var(--teal);color:#fff}
+    .kd li.is-school{background:radial-gradient(120% 120% at 100% 0%,rgba(22,194,182,.25),rgba(22,194,182,0) 55%),linear-gradient(160deg,var(--navy-2),var(--navy));border-color:var(--navy)}
+    .kd li.is-school::before{background:var(--teal-lt);border-color:var(--teal-lt)}
+    .kd li.is-school .kd-day{color:#fff;font-size:30px}
+    .kd li.is-school .kd-day i{font-style:normal;color:var(--teal-lt);margin:0 6px}
+    .kd li.is-school .kd-my{color:var(--teal-lt)}
+    .kd li.is-school .kd-ev{color:#fff}
+    .kd li.is-school .kd-step{color:rgba(255,255,255,.5)}
+    .kd li.is-school .kd-tag{border:1px solid rgba(255,255,255,.3);color:rgba(255,255,255,.85)}
+    @media(max-width:980px){.kd{grid-template-columns:repeat(2,minmax(0,1fr))}.kd::before{display:none}.kd li.is-school{grid-column:1/-1}}
+    @media(max-width:520px){.kd{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1360,15 +1386,15 @@ p.lead,
 </div>
 </div>
 <p class="fee-note">The applicable fee will be confirmed during registration.</p>
-</div><div class="reveal">
+</div><div class="reveal key-dates">
 <h3>Important dates</h3>
-<ul class="dates">
-<li><span class="e">Applications open</span><span class="d">7 January 2027</span></li>
-<li><span class="e">Application deadline</span><span class="d">28 February 2027</span></li>
-<li><span class="e">Notification of acceptance</span><span class="d">12 March 2027</span></li>
-<li><span class="e">Registration &amp; confirmation</span><span class="d">30 April 2027</span></li>
-<li><span class="e">Summer school</span><span class="d">29 Jun – 2 Jul 2027</span></li>
-</ul>
+<ol class="kd">
+<li><span class="kd-step">01</span><span class="kd-day">7</span><span class="kd-my">Jan 2027</span><span class="kd-ev">Applications open</span></li>
+<li class="is-deadline"><span class="kd-step">02</span><span class="kd-day">28</span><span class="kd-my">Feb 2027</span><span class="kd-ev">Application deadline</span><span class="kd-tag">Deadline</span></li>
+<li><span class="kd-step">03</span><span class="kd-day">12</span><span class="kd-my">Mar 2027</span><span class="kd-ev">Notification of acceptance</span></li>
+<li><span class="kd-step">04</span><span class="kd-day">30</span><span class="kd-my">Apr 2027</span><span class="kd-ev">Registration &amp; confirmation</span></li>
+<li class="is-school"><span class="kd-step">05</span><span class="kd-day kd-range">29 Jun<i>–</i>2 Jul</span><span class="kd-my">2027</span><span class="kd-ev">Summer school</span><span class="kd-tag">Elche · UMH</span></li>
+</ol>
 </div>
 </div>
 </div>
