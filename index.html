@@ -249,8 +249,11 @@
   .fac h3{font-family:var(--display);font-weight:600;font-size:20px;margin:0;color:var(--navy);letter-spacing:-.01em}
   .fac .role{font-size:14px;color:var(--teal-deep);margin:3px 0 0;font-weight:500}
   .fac .aff{font-size:13.5px;color:var(--slate);margin:1px 0 12px}
-  .fac .bio{font-size:14px;color:#3a4763;margin:0}
-  .fac .talk{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+  .fac .bio{font-size:14px;color:#3a4763;margin:0 0 18px}
+  .fac{display:flex;flex-direction:column}
+  .fac .body{flex:1;display:flex;flex-direction:column}
+  .fac .net-tag{align-self:flex-start}
+  .fac .talk{margin:auto 0 0;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
   .fac .talk-label{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
   .fac .talk-title{font-family:var(--display);font-size:16px;font-style:italic;color:var(--navy);line-height:1.35}
   .fac .talk-title.tba{color:#9aa4b5}
@@ -959,124 +962,87 @@ p.lead,
       external faculty being finalised.
     </p>
 <div class="fac-grid">
-<!-- MASSIMO SARTORI -->
+<!-- Massimo Sartori -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="Massimo Sartori" class="ph-img" src="massimosartori.webp"/>
 </div>
 <div class="body">
-<span class="net-tag nt-tailor">
-<span class="d"></span>TAILOR keynote
-          </span>
-<h3>Massimo Sartori </h3>
-<p class="role">
-            Full Professor and the Head of Chair of Neuromuscular Robotics
-          </p>
-<p class="aff">
-            University of Twente
-          </p>
-<p class="bio">
-           Director of the NEUBOTICS Lab -  Neuromechanics and Neuromuscular Robotics Lab. 
-          </p>
+<span class="net-tag nt-tailor"><span class="d"></span>TAILOR keynote</span>
+<h3>Massimo Sartori</h3>
+<p class="role">Full Professor &amp; Head of the Chair of Neuromuscular Robotics</p>
+<p class="aff">University of Twente (Netherlands)</p>
+<p class="bio">Director of the NEUBOTICS Lab, focused on neuromechanics and neuromuscular robotics.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title tba">Title to be announced</span></p>
 </div>
 </div>
-<!-- HELEN HUANG -->
+<!-- Helen Huang -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="Helen Huang" class="ph-img" src="helen.jpg"/>
 </div>
 <div class="body">
-<span class="net-tag nt-tailor">
-<span class="d"></span>TAILOR keynote
-          </span>
+<span class="net-tag nt-tailor"><span class="d"></span>TAILOR keynote</span>
 <h3>Helen Huang</h3>
-<p class="role">
-            Jackson Family Distinguished Professor of Biomedical Engineering
-          </p>
-<p class="aff">
-           North Carolina State University &amp; University of North Carolina at Chapel Hill
-          </p>
-<p class="bio">
-            An expert in neural-machine interfaces, wearable robotics, human-robot interaction, and learning-based control for rehabilitation.
-          </p>
+<p class="role">Jackson Family Distinguished Professor of Biomedical Engineering</p>
+<p class="aff">NC State University &amp; UNC Chapel Hill (USA)</p>
+<p class="bio">Expert in neural-machine interfaces, wearable robotics, human-robot interaction and learning-based control for rehabilitation.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title tba">Title to be announced</span></p>
 </div>
 </div>
-<!-- MILAD ZAMANI-->
+<!-- Milad Zamani -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="Milad Zamani" class="ph-img" src="Milad Zamani.jpg"/>
 </div>
 <div class="body">
-<span class="net-tag nt-donut">
-<span class="d"></span>DONUT keynote
-          </span>
-<h3>Dr. Milad Zamani</h3>
-<p class="aff">
-          SDU Microelectronics, University of Southern Denmark
-          </p>
-<p class="bio">
-            This talk explores the evolution of neural interfaces and the role of advanced microelectronics in developing intelligent, energy-efficient, and miniaturized neurotechnologies. 
-          </p>
+<span class="net-tag nt-donut"><span class="d"></span>DONUT keynote</span>
+<h3>Milad Zamani</h3>
+<p class="role">SDU Microelectronics</p>
+<p class="aff">University of Southern Denmark (Denmark)</p>
+<p class="bio">Works on advanced microelectronics for intelligent, energy-efficient and miniaturised neurotechnologies.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title">Brain-Inspired Brain–Computer Interfaces: Toward Intelligent Neurotechnology</span></p>
 </div>
 </div>
-<!-- JORDY THIELEN -->
+<!-- Jordy Thielen -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="Jordy Thielen" class="ph-img" src="jordy.png"/>
 </div>
 <div class="body">
-<span class="net-tag nt-donut">
-<span class="d"></span>DONUT keynote
-          </span>
+<span class="net-tag nt-donut"><span class="d"></span>DONUT keynote</span>
 <h3>Jordy Thielen</h3>
-<p class="aff">
-            Machine Learning &amp; Neural Computing Department, Donders Institute
-            for Brain, Cognition and Behaviour, Radboud University, Nijmegen,
-            Netherlands
-          </p>
+<p class="role">Machine Learning &amp; Neural Computing, Donders Institute</p>
+<p class="aff">Radboud University, Nijmegen (Netherlands)</p>
+<p class="bio">Researches fast, calibration-light brain–computer interfaces based on visual evoked potentials.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title">The code-modulated visual evoked potential (c-VEP): From efficient stimulation to effective decoding for high-speed BCI with minimal to no calibration</span></p>
 </div>
 </div>
-<!-- MARC VAN HULLE -->
+<!-- Marc Van Hulle -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="Marc Van Hulle" class="ph-img" src="marcvanhulle.JPG"/>
 </div>
 <div class="body">
-<span class="net-tag nt-donut">
-<span class="d"></span>DONUT keynote
-          </span>
+<span class="net-tag nt-donut"><span class="d"></span>DONUT keynote</span>
 <h3>Marc Van Hulle</h3>
-<p class="aff">
-            KU Leuven, Computational Neuroscience group, Laboratorium voor
-            Neuro- en Psychofysiologie, Faculteit Geneeskunde (Medical School).
-          </p>
+<p class="role">Computational Neuroscience Group, Faculty of Medicine</p>
+<p class="aff">KU Leuven (Belgium)</p>
+<p class="bio">Researches motor brain–computer interfaces based on electrocorticography.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title">Motor Brain-Computer Interfacing using Electrocorticography</span></p>
 </div>
 </div>
-<!-- EXTERNAL SPEAKERS -->
+<!-- José González -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="José González" class="ph-img" src="ottobock.jpg"/>
 </div>
 <div class="body">
-<span class="net-tag nt-tailor">
-<span class="d"></span>TAILOR keynote
-          </span>
+<span class="net-tag nt-tailor"><span class="d"></span>TAILOR keynote</span>
 <h3>José González</h3>
-<p class="role">
-            Industry &amp; clinical voices
-          </p>
-<p class="aff">
-            Ottobock
-          </p>
-<p class="bio">
-            Invited leaders from industry and the clinic, bridging research
-            and practice.
-          </p>
+<p class="role">Industry &amp; clinical perspective</p>
+<p class="aff">Ottobock</p>
+<p class="bio">Brings the view from industry and the clinic on turning rehabilitation research into practice.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title tba">Title to be announced</span></p>
 </div>
 </div>
@@ -1086,39 +1052,25 @@ p.lead,
 <img alt="Fredrik Heintz" class="ph-img" src="Fredrik.jpg"/>
 </div>
 <div class="body">
-<span class="net-tag nt-tailor">
-<span class="d"></span>TAILOR keynote
-          </span>
+<span class="net-tag nt-tailor"><span class="d"></span>TAILOR keynote</span>
 <h3>Fredrik Heintz</h3>
-<p class="role">
-            Research focuses on Trustworthy AI, machine reasoning and learning, and autonomous systems.
-          </p>
-<p class="aff">
-            Professor of Computer Science at Linköping University
-            Director of the AI4x Center of Excellence, AIICS Division, and ReaL Lab.
-          </p>
+<p class="role">Professor of Computer Science</p>
+<p class="aff">Linköping University (Sweden)</p>
+<p class="bio">Director of the AI4x Center of Excellence; research on trustworthy AI, machine reasoning and learning, and autonomous systems.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title tba">Title to be announced</span></p>
 </div>
 </div>
-<!-- John Krakauer (neuroscientist, Johns Hopkins) -->
+<!-- John W. Krakauer -->
 <div class="fac reveal">
 <div class="photo">
 <img alt="John Krakauer" class="ph-img" src="krakauer.webp"/>
 </div>
 <div class="body">
-<span class="net-tag nt-tailor">
-<span class="d"></span>TAILOR keynote
-          </span>
+<span class="net-tag nt-tailor"><span class="d"></span>TAILOR keynote</span>
 <h3>John W. Krakauer</h3>
-<p class="role">
-            John C. Malone Professor of Neurology, Neuroscience, and Physical Medicine &amp; Rehabilitation
-          </p>
-<p class="aff">
-            Johns Hopkins University School of Medicine (USA)
-          </p>
-<p class="bio">
-            Neuroscientist and neurologist studying human sensorimotor learning and motor recovery after stroke, combining motion analysis, imaging, non-invasive brain stimulation and robotics to develop new approaches to rehabilitation.
-          </p>
+<p class="role">John C. Malone Professor of Neurology, Neuroscience, and Physical Medicine &amp; Rehabilitation</p>
+<p class="aff">Johns Hopkins University School of Medicine (USA)</p>
+<p class="bio">Neuroscientist and neurologist studying sensorimotor learning and motor recovery after stroke.</p>
 <p class="talk"><span class="talk-label">Talk</span><span class="talk-title tba">Title to be announced</span></p>
 </div>
 </div>
